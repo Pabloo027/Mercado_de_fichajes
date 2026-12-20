@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.o
+bin/*
+!bin/.gitkeep
+.venv/
