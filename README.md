@@ -35,14 +35,6 @@ Todo es determinista (semillas fijas; muestreo propio con `mt19937` + módulo). 
 Se excluyen "Without Club", "Retired", etc.; autobucles; fechas fuera de ventana (incluye futuras); clubes sin liga → `OTROS`; filiales fusionables (heurística por nombre, opcional).
 **Revisar con los datos reales:** si las cesiones se identifican en `transfers.csv` y si conviene excluirlas (comparar con y sin).
 
-## Registro de uso de IA (rellenar durante el trabajo)
-| Fecha | Herramienta | Prompt/uso | Qué se aceptó | Qué se corrigió/verificó |
-|---|---|---|---|---|
-| | Claude | Diseño del pipeline y código C++/Python | Estructura, Kosaraju, Dijkstra | Validado contra NetworkX (SCC y Dijkstra) |
-
-## Reparto
-Alumno A: preprocesado, SCC/bow-tie, E1, E2 · Alumno B: BFS/Dijkstra, E3, E4, gráficas · Ambos: memoria y comprensión de todo el código.
-
 ## Limitaciones a discutir en la memoria
 - `clubs.csv` solo trae ~800 clubes con liga; el resto son `OTROS`.
 - Posible **sesgo de selección** del dataset (historial de jugadores de clubes seguidos): bow-tie IN grande / OUT pequeño y menos traspasos en ventanas antiguas podrían ser artefactos de muestreo.
