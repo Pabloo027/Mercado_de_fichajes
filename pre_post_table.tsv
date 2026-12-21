@@ -1,0 +1,15 @@
+metrica	antes (2017-19)	después (2021-23)
+nodos	7449.0	6919.0
+aristas	21991.0	30766.0
+n_scc	4228.0	3298.0
+scc_mayor	3037.0	3506.0
+scc_mayor_frac	0.407706	0.506721
+bowtie_entrada	2651.0	2451.0
+bowtie_salida	583.0	388.0
+bowtie_resto	1178.0	574.0
+dag_fuentes	2248.0	1932.0
+dag_sumideros	917.0	538.0
+dag_aislados	12.0	8.0
+dist_media	5.53093	5.1149
+diametro_cota_inf	17.0	15.0
+frac_alcanzable	0.367792	0.47468
