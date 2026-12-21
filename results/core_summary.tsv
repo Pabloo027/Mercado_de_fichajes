@@ -1,0 +1,15 @@
+metrica	valor
+nodos	796
+aristas	31847
+n_scc	2
+scc_mayor	795
+scc_mayor_frac	0.998744
+bowtie_entrada	1
+bowtie_salida	0
+bowtie_resto	0
+dag_fuentes	1
+dag_sumideros	1
+dag_aislados	0
+dist_media	2.3334
+diametro_cota_inf	4
+frac_alcanzable	0.998742
